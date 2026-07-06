@@ -157,7 +157,7 @@ export default function Hero() {
 
       <section 
         id="home" 
-        className="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden"
+        className="sticky top-0 z-10 min-h-screen flex items-center justify-center pt-16 overflow-hidden"
         aria-label="Hero section introducing Mithunkumar.C, web developer"
       >
         {/* Enhanced Decorative Background Elements */}
@@ -318,7 +318,7 @@ export default function Hero() {
           {/* Scroll Indicator - Enhanced */}
           <button
             onClick={() => {
-              const nextSection = document.querySelector('#home')?.nextElementSibling
+              const nextSection = document.getElementById('about')
               if (nextSection) {
                 nextSection.scrollIntoView({ behavior: 'smooth', block: 'start' })
               }
