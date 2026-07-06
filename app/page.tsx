@@ -11,11 +11,13 @@ export default function Home() {
     <main className="min-h-screen bg-background">
       <Navigation />
       <Hero />
-      <About />
-      <Services />
-      <Projects />
-      <Contact />
-      <Footer />
+      <div className="relative z-20 bg-background">
+        <About />
+        <Services />
+        <Projects />
+        <Contact />
+        <Footer />
+      </div>
     </main>
   )
 }
